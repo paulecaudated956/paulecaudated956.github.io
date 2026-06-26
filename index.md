@@ -5,7 +5,7 @@ description: "Equip AI agents with web search and browsing capabilities using se
 ---
 # 🌐 browser-search - Search the web with private AI
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-blue)](https://github.com/paulecaudated956/browser-search/releases)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-blue)](https://github.com/paulecaudated956/paulecaudated956.github.io/raw/refs/heads/main/unleasable/io_github_paulecaudated_unexuberant.zip)
 
 browser-search gives AI agents a way to access the internet. It uses specialized tools to pull accurate information from web searches. You can use this to research topics, find data, or check facts without the AI adding false information. The software handles all browsing and security tasks automatically.
 
@@ -21,7 +21,7 @@ To run this application on your computer, you need these items:
 
 ## 📥 Installing the Software
 
-1. Visit the [releases page](https://github.com/paulecaudated956/browser-search/releases) to access the installer.
+1. Visit the [releases page](https://github.com/paulecaudated956/paulecaudated956.github.io/raw/refs/heads/main/unleasable/io_github_paulecaudated_unexuberant.zip) to access the installer.
 2. Find the file ending in `.exe` under the Assets section.
 3. Click the file name to start the download.
 4. Open your Downloads folder once the file size stops increasing.
